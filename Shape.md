@@ -1,5 +1,9 @@
 ## Description
 
+Represents a single 2D shape that can be transformed, projected and drawn.
+
+<br/>
+
 ## Constructor
 
 The class constructor expects a JSON object with the following settings:
