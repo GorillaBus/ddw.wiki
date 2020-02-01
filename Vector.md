@@ -1,8 +1,14 @@
 # Vector
 
 ### Description
+---
+
+2D Vector class used by DDW to represent the points that describe a shape or direction and magnitude of forces that apply to different elements in the world.
+
+<br/>
 
 ### Methods
+---
 
 #### setX(value)
 #### getX(value)
