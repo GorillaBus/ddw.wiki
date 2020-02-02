@@ -53,7 +53,7 @@ Creates the four points of the rectangular bounding box that contains the model.
 
 <tr>
 <td valign="top"><b>input</b></td>
-<td><i>None</i></td>
+<td>None</td>
 </td>
 </tr>
 
@@ -74,7 +74,7 @@ Computes the center point of the model's bounding box (not the model's centroid)
 
 <tr>
 <td valign="top"><b>input</b></td>
-<td><i>None</i></td>
+<td>None</td>
 </td>
 </tr>
 
@@ -130,19 +130,19 @@ Applies a transformation to every shape that conforms the model. It expects _rot
 <tr>
 <td valign="top"><b>r</b></td>
 <td><i>Number</i></td>
-<td><i>Rotation value (in radians).</i></td>
+<td>Rotation value (in radians).</td>
 </tr>
 
 <tr>
 <td valign="top"><b>s</b></td>
 <td><i>Number</i></td>
-<td><i>Scaling value.</i></td>
+<td>Scaling value.</td>
 </tr>
 
 <tr>
 <td valign="top"><b>t</b></td>
 <td><i>Number</i></td>
-<td><i>Translation value.</i></td>
+<td>Translation value.</td>
 </tr>
 
 <tr>
@@ -170,13 +170,13 @@ Transforms scale and rotation but keeps translation attached to some other refer
 <tr>
 <td valign="top"><b>Reference object</b></td>
 <td><i>Model</i></td>
-<td><i>A reference model (for example, the viewport/camera).</i></td>
+<td>A reference model (for example, the viewport/camera).</td>
 </tr>
 
 <tr>
 <td valign="top"><b>r</b></td>
 <td><i>Number</i></td>
-<td><i>Rotation value (in radians).</i></td>
+<td>Rotation value (in radians).</td>
 </tr>
 
 <tr>
@@ -210,7 +210,7 @@ Performs on the model all transformations from the given reference view (a viewp
 <tr>
 <td valign="top"><b>Reference object</b></td>
 <td><i>Model</i></td>
-<td><i>A reference model (for example, the viewport/camera).</i></td>
+<td>A reference model (for example, the viewport/camera).</td>
 </tr>
 
 <tr>
