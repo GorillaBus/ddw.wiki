@@ -1,5 +1,7 @@
 ## Description
 
+A graphicable representation of a Body object.
+
 Represents an entity in the 2D world. It's compound of one or more shape objects, and thus, it can also be transformed, projected and drawn. Model templates can be stored in JSON format as seen on the examples in _src/modes/_ and accessed from ```ddw.Models```.
 
 <br/>
@@ -41,7 +43,7 @@ Finds the maximum and minimum values for the X and Y components between all the 
 
 </table>
 
-<br/>
+***
 
 #### getBoundingBox():
 
@@ -62,9 +64,10 @@ Creates the four points of the rectangular bounding box that contains the model.
 
 </table>
 
-<br/>
+***
 
 #### getCenter():
+
 Computes the center point of the model's bounding box (not the model's centroid).
 
 <table>
@@ -82,34 +85,40 @@ Computes the center point of the model's bounding box (not the model's centroid)
 
 </table>
 
-<br/>
+***
 
 #### initDimensions():
+
 Initialization helper. Calculates the width, height and radius of the model and saves the values in class properties.
 
-<br/>
+***
 
 #### getShapes():
+
 Returns a reference to the current model's shapes.
 
-<br/>
+***
 
 #### hide(idx):
+
 Sets a model's shape to invisible by its index.
 
-<br/>
+***
 
 #### show(idx):
+
 Sets a model's shape to visible by its index.
 
-<br/>
+***
 
 #### createShape(settings):
+
 An initialization helper that creates a Shape object given some shape settings.
 
-<br/>
+***
 
 #### transform():
+
 Applies a transformation to every shape that conforms the model. It expects _rotation_, _scale_ and _translation_ values to be applied equaly to each model's shape.
 
 <table>
@@ -130,7 +139,6 @@ Applies a transformation to every shape that conforms the model. It expects _rot
 <td><i>Scaling value.</i></td>
 </tr>
 
-
 <tr>
 <td valign="top"><b>t</b></td>
 <td><i>Number</i></td>
@@ -147,9 +155,10 @@ Applies a transformation to every shape that conforms the model. It expects _rot
 
 </table>
 
-<br/>
+***
 
 #### transformViewport(view, r, s):
+
 Transforms scale and rotation but keeps translation attached to some other reference object like a viewport/camera.
 
 <table>
@@ -186,9 +195,10 @@ Transforms scale and rotation but keeps translation attached to some other refer
 
 </table>
 
-<br/>
+***
 
 #### transformView(view):
+
 Performs on the model all transformations from the given reference view (a viewport/camera object).
 
 <table>
