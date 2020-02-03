@@ -75,19 +75,19 @@ Draws any given polygon defined by a list of points, with the given colors.
 </tr>
 
 <tr>
-<td valign="top"><b>points</b></td>
+<td valign="top">points</td>
 <td><i>Array</i></td>
 <td>Rotation value (in radians).</td>
 </tr>
 
 <tr>
-<td valign="top"><b>strokeColor</b></td>
+<td valign="top">strokeColor</td>
 <td><i>Number</i></td>
 <td>Scaling value.</td>
 </tr>
 
 <tr>
-<td valign="top"><b>fillColor</b></td>
+<td valign="top">fillColor</td>
 <td><i>Number</i></td>
 <td>Translation value.</td>
 </tr>
