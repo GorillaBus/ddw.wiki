@@ -168,19 +168,19 @@ Transforms scale and rotation but keeps translation attached to some other refer
 </tr>
 
 <tr>
-<td valign="top"><b>Reference object</b></td>
+<td valign="top">View</td>
 <td><i>Model</i></td>
-<td>A reference model (for example, the viewport/camera).</td>
+<td>A Model object that represents the view-reference (for example, the viewport/camera).</td>
 </tr>
 
 <tr>
-<td valign="top"><b>r</b></td>
+<td valign="top">r</td>
 <td><i>Number</i></td>
 <td>Rotation value (in radians).</td>
 </tr>
 
 <tr>
-<td valign="top"><b>s</b></td>
+<td valign="top">s</td>
 <td><i>Number</i></td>
 <td><i>Scaling value.</i></td>
 </tr>
@@ -208,9 +208,9 @@ Performs on the model all transformations from the given reference view (a viewp
 </tr>
 
 <tr>
-<td valign="top"><b>Reference object</b></td>
+<td valign="top">View</td>
 <td><i>Model</i></td>
-<td>A reference model (for example, the viewport/camera).</td>
+<td>A Model object that represents the view-reference (for example, the viewport/camera).</td>
 </tr>
 
 <tr>
