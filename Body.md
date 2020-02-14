@@ -1,6 +1,10 @@
 ## Description
 
-A basic physical entity in DDW. Can iterate with forces and with other objects in the world. It is usually linked to a Model object to be graphically represented.
+Represents a basic physical entity in DDW. As a virtual physical object it has mass, a shape (described by a set of points), a position in the world and can be affected by forces. A body can iterate with other bodies in the world, for example, by collision, gravity pull, repealing, etc.
+In DDW the shape of an Body is represented by a Model object that can be transformed to model, world and view. It also contains animation functionality.
+A body has a position vector to define its location in the world, a velocity vector that describes the body's movement and an acceleration vector to which forces are applied to affect the body's velocity.
+
+To facilitate different tasks like broad-phase collision detection a bounding box is always computed for each Body. This bounding box is accesible by the Body's model object as well as the radius of its bounding circle.
 
 <br/>
 
@@ -88,24 +92,24 @@ Performs a **View** transformation on the entity's Model to reflect the current 
 ***
 
 #### getWidth():
-Returns the _width_ of the entity from the world transformation.
+Returns the computed _width_ of the body.
 
 ***
 
 #### getHeight():
-Returns the _height_ of the entity from the world transformation.
+Returns the computed _height_ of the body.
 
 ***
 
 #### getRadius():
-Returns the _radius_ of the entity from the world transformation.
+Returns the computed _radius_ of the body.
 
 
 ***
 
 #### setPosition(vector):
 
-Sets the entity's position to the given Vector object.
+Sets the body's position to the given Vector object.
 
 
 <table>
@@ -122,12 +126,6 @@ Sets the entity's position to the given Vector object.
 </tr>
 
 </table>
-
-***
-
-#### createShape(settings):
-
-An initialization helper that creates a Shape object given some shape settings.
 
 ***
 
@@ -149,6 +147,12 @@ Given a Vector representing a force it will divide it by the entity's mass and a
 </tr>
 
 </table>
+
+***
+
+#### applyNetForce(vector):
+
+A variation of _applyForce_ that will add to the body's acceleration without dividing by its mass, as a net force.
 
 ***
 
