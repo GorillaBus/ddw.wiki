@@ -1,6 +1,6 @@
 ## Description
 
-Handles world updates, entitiy interaction and orchestrates drawing.
+Coordinates space, time and elements in the world. Offers an interface between user components and controls like playback, character control, etc. 
 
 <br/>
 
@@ -9,12 +9,6 @@ Handles world updates, entitiy interaction and orchestrates drawing.
 The class constructor expects a JSON object with the following settings:
 
 <table>
-
-<tr>
-<td valign="top"><b>ctx</b><br><i>required</i></td>
-<td><i>Array</i></td>
-<td>Html canvas 2D context.</td>
-</tr>
 
 <tr>
 <td valign="top"><b>width</b><br><i>optional</i></td>
@@ -35,27 +29,15 @@ The class constructor expects a JSON object with the following settings:
 </tr>
 
 <tr>
-<td valign="top"><b>viewScale</b><br><i>optional</i></td>
-<td><i>Float</i></td>
-<td>Scale value. <i>1 by default.</i></td>
+<td valign="top"><b>bodyManager</b></td>
+<td><i>BodyManager</i></td>
+<td>A BodyManager object.</td>
 </tr>
 
 <tr>
-<td valign="top"><b>viewport</b><br><i>required</i></td>
-<td><i>Viewport</i></td>
-<td>Viewport object, generally used as the camera reference object.</td>
-</tr>
-
-<tr>
-<td valign="top"><b>drawer</b><br><i>required</i></td>
-<td><i>Drawer</i></td>
-<td>A Drawer object.</td>
-</tr>
-
-<tr>
-<td valign="top"><b>intersector</b><br><i>required</i></td>
-<td><i>Intersector</i></td>
-<td>An Intersector object, used to test intersection between viewport and Scene entities.</td>
+<td valign="top"><b>ctx</b></td>
+<td><i>Object</i></td>
+<td>An HTML Canvas 2D context object.</td>
 </tr>
 
 </table>
@@ -76,42 +58,9 @@ Abstract method, should be implemented with code to update the scene.
 
 ***
 
-#### drawWorld():
-
-Uses Drawer to draw the scene in **world** perspective.
-
-***
-
-#### drawViewport():
-
-Uses Drawer to draw the scene in **viewport** perspective.
-
-***
-
-#### draw():
+#### drawBodies():
 
 Draws all scene elements in the set perspective: _world_ or _viewport_.
-
-***
-
-#### addBodies(bodies):
-
-Adds all the Body objects in the _bodies_ array to the scene.
-
-<table>
-
-<tr>
-<td valign="top"><b>input</b></td>
-<td><i>Array</i></td>
-<td>Am array of Body objects.</td>
-</tr>
-
-<tr>
-<td valign="top"><b>output</b><br></td>
-<td colspan="2"><i>None</i></td>
-</tr>
-
-</table>
 
 ***
 
@@ -121,7 +70,7 @@ Iterates and updates all the scene elements.
 
 ***
 
-#### setView(reference):
+#### setViewReference(reference):
 
 Sets the view reference to one of 'world' or 'viewport'.
 
@@ -137,28 +86,6 @@ Sets the view reference to one of 'world' or 'viewport'.
 <td valign="top"><b>output</b><br></td>
 <td colspan="2">None</td>
 </tr>
-
-</table>
-
-***
-
-#### isCamera(body):
-
-Verifies if the given Body object is the current scene Viewport or not.
-
-<table>
-
-<tr>
-<td valign="top"><b>input</b></td>
-<td>Body</td>
-<td>A Body object.</td>
-</tr>
-
-<tr>
-<td valign="top"><b>output</b><br></td>
-<td colspan="2">Boolean</td>
-</tr>
-
 </table>
 
 ***
