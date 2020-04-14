@@ -1,5 +1,3 @@
-## DDW Graphics rendering pipeline
-
 Rendering is the process of converting information about geometric objects into a visual image on a computer screen. The graphics pipeline is, in practice, a sequence of processes that are made over every object in a **DDW** _scene_ to represent the object itself (in its current state) as graphical figures on the screen.
 
 The process of converting virtual physical objects into geometrical shapes that can be painted in your screen is as follows:
